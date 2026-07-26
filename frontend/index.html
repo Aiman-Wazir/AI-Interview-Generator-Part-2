@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+        <div class="blob blob3"></div>
+    </div>
+
+    <div class="container">
+
+        <div class="card">
+
+            <div class="header">
+                <i class="fa-solid fa-user-tie icon"></i>
+
+                <h1>AI Interview Generator</h1>
+
+                <p>
+                    Generate personalized technical and behavioral interview
+                    questions using Artificial Intelligence.
+                </p>
+            </div>
+
+            <form id="interviewForm">
+
+                <div class="input-group">
+
+                    <label>Job Role</label>
+
+                    <input
+                        type="text"
+                        id="role"
+                        placeholder="Machine Learning Engineer"
+                        required
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Skills</label>
+
+                    <input
+                        type="text"
+                        id="skills"
+                        placeholder="Python, TensorFlow, SQL, NLP"
+                        required
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Job Description</label>
+
+                    <textarea
+                        id="job_description"
+                        rows="7"
+                        placeholder="Paste the complete job description here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+                <button id="generateBtn" type="submit">
+
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                    Generate Questions
+
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- Loading -->
+
+        <div id="loading" class="loading hidden">
+
+            <div class="spinner"></div>
+
+            <p>Generating interview questions...</p>
+
+        </div>
+
+
+        <!-- Results -->
+
+        <div id="results" class="results hidden">
+
+            <h2>
+                <i class="fa-solid fa-list-check"></i>
+                Generated Questions
+            </h2>
+
+            <div id="questionContainer">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
